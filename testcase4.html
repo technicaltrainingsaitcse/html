@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Case 4</title>
+</head>
+<body>
+  <h2>User Registration Form</h2>
+  <p>Registration Amount for Indians &#8377; 100 for Others &yen; 100</p>
+  <form action="saveuser.php" method="post">
+    <div>  
+      <label>User ID:</label>
+      <input type="text" id="userid" name="userid" required>
+    </div>
+    <div>
+      <label>Password: </label>
+      <input type="password" id="password" name="password" required>
+    </div>
+    <div>
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="male" checked> Male
+      <input type="radio" id="female" name="gender" value="female"> Female
+    </div>
+    <div>
+      <label>User Type:</label>
+      <select id="usertype" name="usertype" required>
+        <option value="">--Select--</option>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="admin">Admin</option>
+        <option value="superadmin">Super Admin</option>
+      </select>
+    </div>
+    <div>
+      <label>Terms & Conditions</label><br>
+      <textarea class="terms-box" readonly>1. Users must provide accurate information.\n2. The account should not be shared.\n3. Admins can revoke access at any time.
+\n4. Follow community guidelines strictly.\n5. Changes to T&C may happen without notice.
+      </textarea>
+    </div>
+    <div>
+      <input type="checkbox" id="agree" name="agree"> Agree with terms and conditions
+    </div>
+    <div>
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</body>
+</html>
